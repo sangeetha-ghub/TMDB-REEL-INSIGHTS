@@ -1,0 +1,12 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+plotly>=5.18
+statsmodels>=0.14      # plotly OLS trendline
+kaleido>=1.0           # optional: static PNG export of Plotly charts (needs Chrome)
+streamlit>=1.47        # st.navigation pages + server.showEmailPrompt config option
+jupyter
+nbconvert
+nbformat
+ipykernel
